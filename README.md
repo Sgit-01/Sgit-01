@@ -1,3 +1,9 @@
+# Hi there, I'm Sigit Aditya Saputra! 👋
+
+A passionate Computer Science student dedicated to building efficient software solutions, optimizing databases, and engineering seamless workflow automations. 
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # 💫 About Me:
 ### 🚀 About Me<br>- 🏫 **Education:** Computer Science Major at Universitas Djuanda, Bogor<br>- 💼 **Core Focus:** Web Development, Database Management, & Workflow Automation<br>- 🌱 **Current Pursuit:** Diving deeper into server architectures and advanced database optimization<br>- 💬 **Ask me about:** SQL, PostgreSQL, Git/GitHub, or n8n<br><br>---
 
